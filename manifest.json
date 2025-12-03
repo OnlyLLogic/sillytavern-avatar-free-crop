@@ -1,0 +1,8 @@
+{
+  "id": "avatar-free-crop",
+  "name": "Avatar Free Crop",
+  "author": "Твоё имя",
+  "version": "1.0.0",
+  "description": "Убирает фиксированное соотношение 1:1 при выборе аватарки.",
+  "entry": "index.js"
+}
